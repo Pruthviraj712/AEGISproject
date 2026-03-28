@@ -1,0 +1,9 @@
+name: Trigger QA Build from Main
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  call-qa-build:
+    uses: arganitservices/AEGIS-backend/.github/workflows/build.yml@qa-branch

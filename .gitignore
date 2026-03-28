@@ -1,0 +1,12 @@
+/node_modules
+.env
+testLogs.txt
+/.vscode
+/aegis.pub
+/aegis
+/key
+/key.pub
+/README.md
+.github
+node_modules
+.env.local

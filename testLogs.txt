@@ -1,0 +1,17 @@
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-02-2026 13:54:04"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-02-2026 13:54:04"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-02-2026 13:54:04"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-02-2026 13:54:32"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-02-2026 13:54:32"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-02-2026 13:54:32"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-02-2026 13:56:00"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-02-2026 13:56:00"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-02-2026 13:56:01"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-02-2026 13:58:24"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-03-2026 14:17:17"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-03-2026 14:18:09"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:undefined","service":"user-service","timestamp":"28-03-2026 15:35:26"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:5000","service":"user-service","timestamp":"28-03-2026 15:36:02"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:5000","service":"user-service","timestamp":"28-03-2026 15:36:11"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:5000","service":"user-service","timestamp":"28-03-2026 15:38:40"}
+{"label":"winston log","level":"\u001b[32minfo\u001b[39m","message":"Server is working on http://localhost:5000","service":"user-service","timestamp":"28-03-2026 15:38:50"}
